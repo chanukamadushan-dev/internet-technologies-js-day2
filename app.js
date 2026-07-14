@@ -69,7 +69,7 @@ heading.innerText=(+NUm1.value)*(+NUm2.value);
 
 console.log(heading);
 console.log(heading.textContent);*/
-let customerList = [];
+/*let customerList = [];
 
 function btnAddCustomerOnAction() {
     let txtId = document.getElementById("txtId").value;
@@ -111,7 +111,31 @@ function btnShowCustomerOnAction() {
     }
 
     tblCustomers.innerHTML = body;
+}*/
+
+let orders =[];
+
+let order = {
+    orderId : "o0001",
+    customerId : "c0001",
+    orderDate : "2024-06-10",
+    Total : 25000.0
 }
+
+let order2 = {
+    orderId : "o0002",
+    customerId : "c0002",
+    orderDate : "2024-06-11",
+    Total : 30000.0
+}
+
+orders.push(order);
+orders.push(order2);
+console.log(orders[1].orderId);
+
+
+
+
 
 
 
