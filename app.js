@@ -115,23 +115,53 @@ function btnShowCustomerOnAction() {
 
 let orders =[];
 
-let order = {
-    orderId : "o0001",
-    customerId : "c0001",
-    orderDate : "2024-06-10",
-    Total : 25000.0
+function btnAddOnAction() {
+    let txtOrderId = document.getElementById("inputOrderId").value;
+    let txtCustomerId = document.getElementById("inputCustomerId").value;
+    let txtCustomerName = document.getElementById("inputCustomerName").value;
+    let txtOrderDate = document.getElementById("inputDate").value;
+    let txtTotal = document.getElementById("inputTotal").value;
+
+
+    let order = {
+        orderId : txtOrderId,
+        customerId : txtCustomerId,
+        customerName : txtCustomerName,
+        orderDate : txtOrderDate,
+        Total : txtTotal
+    }
+
+    orders.push(order);
+    console.log(orders);
+
+    let tblOrders = document.getElementById("tblOrders")
+    let body = ""
+
+    for (let index = 0; index < orders.length; index++) {
+        const order = orders[index];
+        body += `<tr>
+            <td>${orders[index].orderId}</td>
+            <td>${orders[index].customerId}</td>
+            <td>${orders[index].customerName}</td>
+            <td>${orders[index].orderDate}</td>
+            <td>${orders[index].Total}</td>
+        </tr>`
+        
+    }
+
+    tblOrders.innerHTML = body;
 }
 
-let order2 = {
-    orderId : "o0002",
-    customerId : "c0002",
-    orderDate : "2024-06-11",
-    Total : 30000.0
-}
 
-orders.push(order);
-orders.push(order2);
-console.log(orders[1].orderId);
+
+// let order2 = {
+//     orderId : "o0002",
+//     customerId : "c0002",
+//     orderDate : "2024-06-11",
+//     Total : 30000.0
+// }
+
+
 
 
 
